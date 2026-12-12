@@ -36,6 +36,7 @@ Before that I spent five years at SoluLab, going from Senior Developer to Princi
 | **13 years** | building and shipping web products |
 | **35+ tools** | built for an AI assistant as MCP servers |
 | **30+ engineers** | worked with as Principal Engineer |
+| | |
 
 </div>
 
