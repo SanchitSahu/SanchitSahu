@@ -41,6 +41,7 @@ Today I'm a Senior Software Engineer at [Smartapp](https://smartapp.com), a work
 | **5 roles** | from junior developer to Principal Engineer |
 | **30+ engineers** | worked with as Principal Engineer |
 | **2 promotions** | as SoluLab grew from about 10 to 60+ people |
+| | |
 
 </div>
 
